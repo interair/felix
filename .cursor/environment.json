@@ -1,0 +1,14 @@
+{
+  "name": "Apache Felix (OSGi framework)",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "felix",
+      "command": "cd main && exec java -jar bin/felix.jar"
+    }
+  ]
+}
